@@ -1,0 +1,8 @@
+.gradle/
+.gradle-user/
+.android-home/
+.tmp/
+build/
+app/build/
+local.properties
+public_sources/
